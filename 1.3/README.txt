@@ -1,0 +1,3 @@
+Support for the beta "pre-created files" feature has been removed; in its place, support for creating virtual disks ranging in size from 1 MB to 60 TB has been added. 
+You can now configure between one and 54 such disks to mount automatically at startup.
+Additionally, support for more archive formats has been included, the installer interface has been improved, and a bug related to the installation of 7-Zip has been fixed.
