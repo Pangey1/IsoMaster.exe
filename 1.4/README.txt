@@ -1,0 +1,1 @@
+Fixed a bug related to the creation of a two-megabyte file within an image, as well as an image-reading error; added a manual setting for the number of disks in the autorun feature; however, the bug affecting the autorun functionality could not be fixed.
