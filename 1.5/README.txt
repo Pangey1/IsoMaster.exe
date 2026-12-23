@@ -1,9 +1,4 @@
 # MasterIso v1.5 — GitHub Release Description
-
-Here's a ready-to-paste `README.md` / release description in English:
-
----
-
 # 🖴 MasterIso — MS ISO Image Manager v1.5
 
 **A lightweight Windows utility for creating, converting and managing disk images (ISO, IMG, BIN, VHD, VHDX, VDI, VMDK and more).**
